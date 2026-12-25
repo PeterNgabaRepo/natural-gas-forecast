@@ -14,6 +14,8 @@ One-month-ahead forecasts, each using only earlier months (24 forecasts):
 
 About 13% less error than assuming nothing changes. Twenty-four forecasts is a small sample.
 
+In a separate check that is not in this repo, a trend with a smooth yearly sine curve did better (0.220), so quarterly factors are not the best choice for this data.
+
 ## A bug in the first version
 
 My first version overwrote the whole seasonal column on each pass through a loop, so one quarter's factor was applied to every month. It ran without errors. A test now checks that each quarter keeps its own factor.
